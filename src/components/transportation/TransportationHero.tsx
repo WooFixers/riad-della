@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
-import { BookingDialog } from "@/components/BookingDialog";
+import { BOOKING_ENGINE_URL } from "@/lib/constants";
 import heroImage from "@/assets/discover-marrakech.jpg";
 
 const TransportationHero = () => {
@@ -50,9 +50,11 @@ const TransportationHero = () => {
           transition={{ duration: 0.5, delay: 0.3, ease: [0.4, 0, 0.2, 1] as const }}
           className="mt-10"
         >
-          <BookingDialog>
-            <Button variant="hero" size="lg">{t("cta")}</Button>
-          </BookingDialog>
+          <Button variant="hero" size="lg" asChild>
+            <a href={BOOKING_ENGINE_URL} target="_blank" rel="noopener noreferrer">
+              {t("cta")}
+            </a>
+          </Button>
         </motion.div>
       </div>
     </section>

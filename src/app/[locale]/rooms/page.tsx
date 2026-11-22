@@ -5,7 +5,8 @@ import RoomsIntro from "@/components/rooms/RoomsIntro";
 import RoomShowcase from "@/components/rooms/RoomShowcase";
 import RoomAmenities from "@/components/rooms/RoomAmenities";
 import RiadAtmosphere from "@/components/rooms/RiadAtmosphere";
-import RoomBookingForm from "@/components/rooms/RoomBookingForm";
+import RoomsCta from "@/components/rooms/RoomsCta";
+import RoomInquiryForm from "@/components/rooms/RoomInquiryForm";
 import Footer from "@/components/Footer";
 import { getBreadcrumbSchema, getFAQSchema } from "@/lib/structured-data";
 
@@ -81,7 +82,8 @@ export default function Rooms() {
         <RoomShowcase />
         <RoomAmenities />
         <RiadAtmosphere />
-        <RoomBookingForm />
+        <RoomsCta />
+        <RoomInquiryForm />
       </main>
       <Footer />
     </>

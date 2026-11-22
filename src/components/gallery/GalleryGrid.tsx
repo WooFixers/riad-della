@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { X, ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { BookingDialog } from "@/components/BookingDialog";
+import { BOOKING_ENGINE_URL } from "@/lib/constants";
 
 // Import all images from the gallery subfolders
 import food1 from "@/assets/gallery/food/food-1.webp";
@@ -238,11 +238,11 @@ const GalleryGrid = () => {
           <p className="font-sourcesans text-sm md:text-base text-muted-foreground max-w-xl mx-auto mb-8 leading-[1.6]">
             {t("ctaText")}
           </p>
-          <BookingDialog>
-            <Button variant="default" size="lg" className="px-8 font-sourcesans">
+          <Button variant="default" size="lg" className="px-8 font-sourcesans" asChild>
+            <a href={BOOKING_ENGINE_URL} target="_blank" rel="noopener noreferrer">
               {t("ctaButton")}
-            </Button>
-          </BookingDialog>
+            </a>
+          </Button>
         </div>
 
       </div>

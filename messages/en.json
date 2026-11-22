@@ -356,6 +356,7 @@
   },
   "RoomShowcase": {
     "checkAvailability": "Book this Room",
+    "haveQuestions": "Have Questions?",
     "rooms": {
       "lina": {
         "name": "Lina — Double Room",
@@ -468,6 +469,17 @@
     "directBenefitsTitle": "Direct Booking Advantages",
     "bestPriceTitle": "Best Price Guaranteed",
     "bestPriceSubtitle": "Lowest rates guaranteed with zero intermediary fees.",
+    "inquiryHeading": "Not Sure Which Room to Choose?",
+    "inquirySubheading": "Have questions about our rooms, dates, or bespoke services? Send us a message and our team will help you choose the best option.",
+    "roomInterested": "Room of interest (optional)",
+    "notSureOption": "I am not sure / Need advice",
+    "questionLabel": "Your Questions or Requests *",
+    "questionPlaceholder": "Tell us about your dates, preferences, group size, or any specific questions...",
+    "questionRequired": "Please enter your question or request",
+    "sendInquiry": "Send Inquiry",
+    "askUs": "Ask a Question",
+    "inquiryToastTitle": "Inquiry sent",
+    "inquiryToastDescription": "Thank you! We'll reply to your questions shortly.",
     "room": "Room *",
     "roomPlaceholder": "Select a room",
     "roomRequired": "Please select a room",

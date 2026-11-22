@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
-import { BookingDialog } from "@/components/BookingDialog";
+import { Link } from "@/lib/navigation";
+import { BOOKING_ENGINE_URL } from "@/lib/constants";
 import heroImage from "@/assets/hero-courtyard.jpeg";
 
 const HeroSection = () => {
@@ -50,13 +51,15 @@ const HeroSection = () => {
           transition={{ duration: 0.5, delay: 0.3, ease: [0.4, 0, 0.2, 1] }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10"
         >
-          <BookingDialog>
-            <Button variant="hero" size="lg">
+          <Button variant="hero" size="lg" asChild>
+            <a href={BOOKING_ENGINE_URL} target="_blank" rel="noopener noreferrer">
               {t("checkAvailability")}
-            </Button>
-          </BookingDialog>
-          <Button variant="heroOutline" size="lg">
-            {t("discoverRiad")}
+            </a>
+          </Button>
+          <Button variant="heroOutline" size="lg" asChild>
+            <Link href="/rooms">
+              {t("discoverRiad")}
+            </Link>
           </Button>
         </motion.div>
       </div>

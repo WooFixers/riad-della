@@ -21,7 +21,7 @@ import {
 } from "@/components/ui/navigation-menu";
 import logo from "@/assets/riad-della-logo.png";
 import { locales, type Locale } from "@/lib/navigation";
-import { BookingDialog } from "@/components/BookingDialog";
+import { BOOKING_ENGINE_URL } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 const localeLabels: Record<Locale, string> = {
@@ -145,9 +145,11 @@ const Navbar = () => {
           </Link>
 
           {/* Book Now CTA */}
-          <BookingDialog>
-            <Button variant="default" size="sm">{t("checkAvailability")}</Button>
-          </BookingDialog>
+          <Button variant="default" size="sm" asChild>
+            <a href={BOOKING_ENGINE_URL} target="_blank" rel="noopener noreferrer">
+              {t("checkAvailability")}
+            </a>
+          </Button>
 
           {/* Language switcher */}
           <DropdownMenu>
@@ -245,11 +247,16 @@ const Navbar = () => {
 
             {/* Book Now */}
             <div className="pt-3">
-              <BookingDialog onBeforeOpen={() => setMenuOpen(false)}>
-                <Button variant="default" size="default" className="w-full">
+              <Button variant="default" size="default" className="w-full" asChild>
+                <a
+                  href={BOOKING_ENGINE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMenuOpen(false)}
+                >
                   {t("checkAvailability")}
-                </Button>
-              </BookingDialog>
+                </a>
+              </Button>
             </div>
 
             {/* Language switcher */}

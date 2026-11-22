@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
-import { Link } from "@/lib/navigation";
+import { BOOKING_ENGINE_URL } from "@/lib/constants";
 
 const RoomsCta = () => {
   const t = useTranslations("RoomsCta");
@@ -28,10 +28,14 @@ const RoomsCta = () => {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">
             <Button size="lg" asChild>
-              <Link href="/contact">{t("checkAvailability")}</Link>
+              <a href={BOOKING_ENGINE_URL} target="_blank" rel="noopener noreferrer">
+                {t("checkAvailability")}
+              </a>
             </Button>
             <Button variant="outline" size="lg" asChild>
-              <Link href="/contact">{t("contactUs")}</Link>
+              <a href="#ask-question">
+                {t("contactUs")}
+              </a>
             </Button>
           </div>
         </motion.div>

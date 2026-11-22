@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Users, Wind, Waves, Bath, Shield, MountainSnow, Droplets, Flame, Coffee } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { BookingDialog } from "@/components/BookingDialog";
+import { BOOKING_ENGINE_URL } from "@/lib/constants";
 import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import linaBedroom1 from "@/assets/riad/lina/bedroom-1.webp";
@@ -116,9 +116,18 @@ const RoomShowcase = () => {
                   );
                 })}
               </ul>
-              <BookingDialog>
-                <Button variant="outline">{t("checkAvailability")}</Button>
-              </BookingDialog>
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <Button variant="default" asChild>
+                  <a href={BOOKING_ENGINE_URL} target="_blank" rel="noopener noreferrer">
+                    {t("checkAvailability")}
+                  </a>
+                </Button>
+                <Button variant="outline" asChild>
+                  <a href="#ask-question">
+                    {t("haveQuestions")}
+                  </a>
+                </Button>
+              </div>
             </div>
           </motion.div>
         ))}

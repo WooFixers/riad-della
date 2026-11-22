@@ -4,6 +4,7 @@ import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { GoogleTagManager } from "@next/third-parties/google";
 import Providers from "@/components/Providers";
+import { FloatingCtaBar } from "@/components/FloatingCtaBar";
 import { locales } from "@/lib/navigation";
 import { getLodgingBusinessSchema, getWebSiteSchema } from "@/lib/structured-data";
 import "../globals.css";
@@ -64,7 +65,10 @@ export default async function LocaleLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebSiteSchema()) }}
         />
         <NextIntlClientProvider messages={messages}>
-          <Providers>{children}</Providers>
+          <Providers>
+            {children}
+            <FloatingCtaBar />
+          </Providers>
         </NextIntlClientProvider>
         {process.env.NEXT_PUBLIC_GTM_ID && (
           <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM_ID} />

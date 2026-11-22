@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
-import { BookingDialog } from "@/components/BookingDialog";
+import { Link } from "@/lib/navigation";
+import { BOOKING_ENGINE_URL } from "@/lib/constants";
 
 const CtaSection = () => {
   const t = useTranslations("CtaSection");
@@ -27,13 +28,15 @@ const CtaSection = () => {
             {t("subheading")}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">
-            <BookingDialog>
-              <Button variant="default" size="lg">
+            <Button variant="default" size="lg" asChild>
+              <a href={BOOKING_ENGINE_URL} target="_blank" rel="noopener noreferrer">
                 {t("checkAvailability")}
-              </Button>
-            </BookingDialog>
-            <Button variant="outline" size="lg">
-              {t("contactUs")}
+              </a>
+            </Button>
+            <Button variant="outline" size="lg" asChild>
+              <Link href="/contact">
+                {t("contactUs")}
+              </Link>
             </Button>
           </div>
           <p className="font-sourcesans text-sm text-muted-foreground mt-6">

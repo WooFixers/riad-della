@@ -356,6 +356,7 @@
   },
   "RoomShowcase": {
     "checkAvailability": "Prenota questa Camera",
+    "haveQuestions": "Hai Domande?",
     "rooms": {
       "lina": {
         "name": "Lina — Camera Doppia",
@@ -468,6 +469,17 @@
     "directBenefitsTitle": "Vantaggi della Prenotazione Diretta",
     "bestPriceTitle": "Miglior Prezzo Garantito",
     "bestPriceSubtitle": "La tariffa più conveniente garantita, senza commissioni di intermediari.",
+    "inquiryHeading": "Indeciso su quale camera scegliere?",
+    "inquirySubheading": "Avete domande sulle nostre camere, date o servizi? Inviateci un messaggio e vi consiglieremo con piacere.",
+    "roomInterested": "Camera di interesse (opzionale)",
+    "notSureOption": "Non sono sicuro / Chiedo consiglio",
+    "questionLabel": "Le tue Domande o Richieste *",
+    "questionPlaceholder": "Scriveteci le vostre date, preferenze o qualsiasi domanda...",
+    "questionRequired": "Inserite la vostra domanda o richiesta",
+    "sendInquiry": "Invia Domanda",
+    "askUs": "Fai una Domanda",
+    "inquiryToastTitle": "Richiesta inviata",
+    "inquiryToastDescription": "Grazie! Risponderemo alle vostre domande al più presto.",
     "room": "Camera *",
     "roomPlaceholder": "Seleziona una camera",
     "roomRequired": "Seleziona una camera",
