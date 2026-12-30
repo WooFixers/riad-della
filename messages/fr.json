@@ -810,5 +810,10 @@
     "submitting": "Envoi en cours…",
     "toastTitle": "Demande envoyée !",
     "toastDescription": "Nous vous contacterons dans les 24 heures pour confirmer la disponibilité."
+  },
+  "HousePolicy": {
+    "eyebrow": "Règlement de la Maison",
+    "heading": "Boissons Alcoolisées Extérieures",
+    "description": "Afin de préserver l'atmosphère familiale et paisible du Riad Della, il n'est pas permis aux hôtes d'apporter des boissons alcoolisées provenant de l'extérieur au sein du riad. Nous vous remercions pour votre compréhension."
   }
 }

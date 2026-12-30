@@ -5,6 +5,7 @@ import RoomsIntro from "@/components/rooms/RoomsIntro";
 import RoomShowcase from "@/components/rooms/RoomShowcase";
 import RoomAmenities from "@/components/rooms/RoomAmenities";
 import RiadAtmosphere from "@/components/rooms/RiadAtmosphere";
+import HousePolicy from "@/components/HousePolicy";
 import RoomsCta from "@/components/rooms/RoomsCta";
 import RoomInquiryForm from "@/components/rooms/RoomInquiryForm";
 import Footer from "@/components/Footer";
@@ -56,6 +57,11 @@ const faqs = [
     answer:
       "Booking directly with us guarantees the best available price with zero intermediary fees.",
   },
+  {
+    question: "Are guests allowed to bring alcoholic drinks from outside?",
+    answer:
+      "No. To preserve the peaceful family atmosphere of Riad Della, guests are not permitted to bring alcoholic drinks from outside onto the property.",
+  },
 ];
 
 export default function Rooms() {
@@ -82,6 +88,7 @@ export default function Rooms() {
         <RoomShowcase />
         <RoomAmenities />
         <RiadAtmosphere />
+        <HousePolicy />
         <RoomsCta />
         <RoomInquiryForm />
       </main>

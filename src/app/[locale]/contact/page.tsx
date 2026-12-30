@@ -5,6 +5,7 @@ import ReservationForm from "@/components/contact/ReservationForm";
 import DirectContact from "@/components/contact/DirectContact";
 import ContactMap from "@/components/contact/ContactMap";
 import TravelAssistance from "@/components/contact/TravelAssistance";
+import HousePolicy from "@/components/HousePolicy";
 import ContactCta from "@/components/contact/ContactCta";
 import Footer from "@/components/Footer";
 import { getBreadcrumbSchema, getFAQSchema, RIAD_DELLA } from "@/lib/structured-data";
@@ -74,6 +75,7 @@ export default function Contact() {
         <DirectContact />
         <ContactMap />
         <TravelAssistance />
+        <HousePolicy />
         <ContactCta />
       </main>
       <Footer />
